@@ -75,7 +75,7 @@ jobs:
           exit 1
 
       - name: Install runn and awslim
-        uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5.2.8
+        uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
 
       - name: End-to-end test
         run: make test-e2e
